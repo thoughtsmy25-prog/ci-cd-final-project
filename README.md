@@ -1,5 +1,6 @@
 # DevOps Capstone
-![Build Status](https://github.com/thoughtsmy25-prog/ci-cd-final-project/actions/workflows/workflow.yml/badge.svg)
+[![Build Status](https://github.com/thoughtsmy25-prog/ci-cd-final-project/actions/workflows/workflow.yml/badge.svg?branch=main)](https://github.com/thoughtsmy25-prog/ci-cd-final-project/actions/workflows/workflow.yml)
+
 
 ## Project Description
 
